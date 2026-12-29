@@ -18,15 +18,16 @@
     "version:bump": "node ./scripts/bump-version.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.18.2",
-    "ws": "^8.18.0"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ws": "^8.18.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@anthropic-ai/mcpb": "^1.1.1",
     "@types/node": "^24.5.2",
     "@types/ws": "^8.18.1",
-    "esbuild": "^0.27.4",
+    "esbuild": "^0.28.2",
     "typescript": "^5.9.2",
-    "vitest": "^3.2.7"
+    "vitest": "^4.1.12"
   }
 }
