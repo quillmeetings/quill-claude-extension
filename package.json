@@ -2,6 +2,9 @@
   "name": "quill-claude-extension",
   "version": "1.0.1",
   "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "clean": "rm -rf dist",
     "env:dev": "node ./scripts/generate-env.mjs --mode dev",

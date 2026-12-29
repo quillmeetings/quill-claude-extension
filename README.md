@@ -4,8 +4,10 @@ This is a simple stdio-based MCPB extension that exposes tools locally by creati
 
 ## Requirements
 
-- Node.js 18+
+- Node.js 22.12+ to build and test (Vitest 4 and Vite 8 require it)
 - npm
+
+Claude Desktop runs the packed extension on its own Node runtime, so `manifest.json` keeps `runtimes.node` at `>=18.0.0`.
 
 ## Install
 
